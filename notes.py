@@ -1,7 +1,6 @@
 notes = [12, 15, 8, 17, 20,11,19.25,15]
 
-moyenne = sum(notes) / len(notes)
-minimum = min(notes)
+moyenne = round(sum(notes) / len(notes), 2)minimum = min(notes)
 maximum = max(notes)
 
 print("minimum :", minimum)
