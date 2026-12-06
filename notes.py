@@ -1,4 +1,4 @@
-notes = [12, 15, 8, 17, 15]
+notes = [12, 15, 8, 17, 20,11,19.25,15]
 
 moyenne = sum(notes) / len(notes)
 minimum = min(notes)
